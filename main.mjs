@@ -1,3 +1,6 @@
+// Top-10 word frequency: one byte pass, FNV-1a hash computed while
+// scanning, custom open-addressing table, exact byte compare on hits
+// (hash collisions never merge two different words).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 
 const inDir = process.env.MAKEFUN_INPUT_DIR || '/input';
